@@ -11,7 +11,7 @@ PrecompileTools = "aea7be01-6a6a-4083-8856-8a6e6704d82a"
 StyledStrings = "f489334b-da3d-4c2e-b8f0-e476e12c162b"
 
 [compat]
-CodeTracking = "1.3"
+CodeTracking = "1.3, 2"
 InteractiveUtils = "1.7"
 Markdown = "1.7"
 PrecompileTools = "1.2"
